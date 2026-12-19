@@ -1,0 +1,198 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f2f5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+  margin: 0;
+}
+
+/* Search Area */
+.search-container {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 1rem;
+  position: relative;
+  width: 100%;
+  max-width: 350px;
+}
+
+#PokemonName {
+  flex-grow: 1;
+  padding: 10px 15px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  outline: none;
+}
+
+#searchBtn {
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  background-color: #ef5350;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+
+#searchBtn:hover {
+  background-color: #e53935;
+}
+
+/* Suggestions Dropdown */
+.suggestions {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: calc(100% - 100px); /* Matches input width approx */
+  max-height: 200px;
+  overflow-y: auto;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+  margin-top: 5px;
+  padding: 0;
+  list-style: none;
+  z-index: 10;
+  display: none;
+}
+
+.suggestions li {
+  padding: 10px 15px;
+  cursor: pointer;
+  text-transform: capitalize;
+  border-bottom: 1px solid #f0f2f5;
+  color: #333;
+  font-size: 0.95rem;
+}
+
+.suggestions li:last-child {
+  border-bottom: none;
+}
+
+.suggestions li:hover {
+  background-color: #f8f9fa;
+  color: #ef5350;
+  font-weight: bold;
+}
+
+/* Card Design */
+.pokemon-card {
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  padding: 2rem;
+  width: 100%;
+  max-width: 350px;
+  margin-top: 1rem;
+  transition: transform 0.3s ease;
+  box-sizing: border-box;
+}
+
+.pokemon-card:hover {
+  transform: translateY(-5px);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-transform: capitalize;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 1rem;
+}
+
+.card-header h2 { margin: 0; color: #333; font-size: 1.5rem; }
+.card-header span { color: #888; font-weight: bold; font-size: 1.2rem; }
+
+.image-container {
+  display: flex;
+  justify-content: center;
+  margin: 1.5rem 0;
+  background: #f8f9fa;
+  border-radius: 50%;
+  padding: 1rem;
+}
+
+.image-container img {
+  width: 180px;
+  height: 180px;
+  object-fit: contain;
+}
+
+.types-container {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.type-badge {
+  padding: 0.4rem 1.2rem;
+  border-radius: 20px;
+  color: white;
+  font-weight: bold;
+  text-transform: capitalize;
+  font-size: 0.9rem;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+}
+
+.description {
+  text-align: center;
+  font-style: italic;
+  color: #555;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  margin-bottom: 1.5rem;
+  padding: 0 10px;
+}
+
+.physical-info {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 1.5rem;
+  color: #555;
+  background: #f8f9fa;
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 0.95rem;
+}
+
+/* Stats */
+.stat-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.6rem;
+  font-size: 0.9rem;
+}
+
+.stat-name {
+  width: 110px;
+  text-transform: capitalize;
+  color: #666;
+}
+
+.stat-value {
+  width: 30px;
+  text-align: right;
+  margin-right: 15px;
+  font-weight: bold;
+}
+
+.stat-bar-bg {
+  flex-grow: 1;
+  height: 8px;
+  background: #eee;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.stat-bar-fill {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.5s ease-out;
+}

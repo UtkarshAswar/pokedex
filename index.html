@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modern Pokédex</title>
+  <!-- Link to external CSS file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Search Bar with Suggestions -->
+  <div class="search-container">
+    <input type="text" id="PokemonName" placeholder="Enter Pokémon (e.g. charizard)" autocomplete="off">
+    <button id="searchBtn" onclick="fetchData()">Search</button>
+    <!-- Dropdown list for suggestions -->
+    <ul id="suggestionsList" class="suggestions"></ul>
+  </div>
+
+  <!-- The Modern Pokémon Card (Hidden by default) -->
+  <div class="pokemon-card" id="pokemonCard" style="display: none;">
+    
+    <div class="card-header">
+      <h2 id="nameDisplay">Name</h2>
+      <span id="idDisplay">#000</span>
+    </div>
+    
+    <div class="image-container">
+      <img id="PokemonSprite" src="" alt="Pokemon Sprite" style="display: none;">
+    </div>
+    
+    <div class="types-container" id="typesDisplay">
+      <!-- Type badges are injected here -->
+    </div>
+
+    <!-- Description Area -->
+    <p class="description" id="descriptionDisplay"></p>
+    
+    <div class="physical-info">
+      <div><strong>Height:</strong> <span id="heightDisplay"></span>m</div>
+      <div><strong>Weight:</strong> <span id="weightDisplay"></span>kg</div>
+    </div>
+    
+    <div class="stats-container" id="statsDisplay">
+      <!-- Stat progress bars are injected here -->
+    </div>
+    
+  </div>
+
+  <!-- Link to external JavaScript file -->
+  <script src="script.js"></script>
+</body>
+</html>
